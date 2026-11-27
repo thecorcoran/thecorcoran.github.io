@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#000000"/>
+  <!-- Top HUD bar -->
+  <line x1="48" y1="68" x2="752" y2="68" stroke="#262520" stroke-width="1"/>
+  <text x="52" y="45" fill="#f2ece0" font-family="Courier New, monospace" font-size="13" font-weight="bold">UNCLE GUS'S FLOAT HOUSE</text>
+  <text x="268" y="45" fill="#c9a255" font-family="Courier New, monospace" font-size="13">DAY 1 · 9:00 AM</text>
+  <text x="456" y="45" fill="#7b776c" font-family="Courier New, monospace" font-size="13">TIDE</text>
+  <text x="498" y="45" fill="#6ea4b8" font-family="Courier New, monospace" font-size="13" font-weight="bold">[~~~.........] ↑</text>
+  <rect x="640" y="30" width="82" height="22" fill="none" stroke="#262520" stroke-width="1"/>
+  <text x="648" y="45" fill="#d6d1c4" font-family="Courier New, monospace" font-size="12">GROUNDED</text>
+
+  <!-- Title & Opening -->
+  <text x="52" y="108" fill="#c9a255" font-family="Courier New, monospace" font-size="18" font-weight="bold">LITTLE HOLLYWOOD — Olympia, WA, 1931</text>
+  <text x="52" y="138" fill="#f2ece0" font-family="Courier New, monospace" font-size="14" font-weight="bold">UNCLE GUS'S FLOAT HOUSE</text>
+
+  <text x="52" y="170" fill="#d6d1c4" font-family="Courier New, monospace" font-size="14">One room of tar-papered cedar, smells of salt, pitch, and old</text>
+  <text x="52" y="192" fill="#d6d1c4" font-family="Courier New, monospace" font-size="14">tobacco. The cabin sits dead level on the Deschutes mudflats.</text>
+  <text x="52" y="214" fill="#d6d1c4" font-family="Courier New, monospace" font-size="14">Near the stove, two pine floorboards show fresh pry scars.</text>
+  <text x="52" y="236" fill="#d6d1c4" font-family="Courier New, monospace" font-size="14">City marshals raid at dawn on Day 3. Watch the tide.</text>
+
+  <text x="52" y="276" fill="#7b776c" font-family="Courier New, monospace" font-size="14">&gt; pry floorboards</text>
+  <text x="52" y="302" fill="#8db37e" font-family="Courier New, monospace" font-size="14">With a shriek of rusty nails, two boards lift clear—revealing</text>
+  <text x="52" y="324" fill="#8db37e" font-family="Courier New, monospace" font-size="14">a slatted crate of Canadian rye whisky packed in straw!</text>
+
+  <text x="52" y="364" fill="#7b776c" font-family="Courier New, monospace" font-size="14">&gt; wait for 3am</text>
+  <text x="52" y="390" fill="#6ea4b8" font-family="Courier New, monospace" font-size="14">NIGHT 3, 3:00 AM — High tide peaks at 12 ft. Float houses</text>
+  <text x="52" y="412" fill="#6ea4b8" font-family="Courier New, monospace" font-size="14">ride afloat on the flood. Ready to tow out to Budd Inlet.</text>
+
+  <!-- Single Input Line -->
+  <line x1="48" y1="448" x2="752" y2="448" stroke="#262520" stroke-width="1"/>
+  <text x="52" y="476" fill="#c9a255" font-family="Courier New, monospace" font-size="16" font-weight="bold">&gt;</text>
+  <text x="72" y="476" fill="#f2ece0" font-family="Courier New, monospace" font-size="16">cast off_</text>
+</svg>
