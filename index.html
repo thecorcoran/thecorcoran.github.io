@@ -94,7 +94,7 @@
       <!-- FILTER TABS -->
       <div class="filter-bar" role="tablist" aria-label="Project categories">
         <button class="filter-pill active" data-category="all" role="tab" aria-selected="true">
-          All Works <span class="pill-count" id="count-all">17</span>
+          All Works <span class="pill-count" id="count-all">18</span>
         </button>
         <button class="filter-pill" data-category="curriculum" role="tab" aria-selected="false">
           Curriculums and Supports <span class="pill-count">7</span>
@@ -107,6 +107,9 @@
         </button>
         <button class="filter-pill" data-category="craft" role="tab" aria-selected="false">
           Building, Boats &amp; Hardware <span class="pill-count">5</span>
+        </button>
+        <button class="filter-pill" data-category="games" role="tab" aria-selected="false">
+          Games <span class="pill-count">1</span>
         </button>
       </div>
 
@@ -738,6 +741,54 @@
           </div>
         </div>
 
+        <!-- ==========================================
+             CATEGORY 5: GAMES
+             ========================================== -->
+        <div class="category-group" data-group="games">
+          <div class="group-header">
+            <span class="group-num">V.</span>
+            <h3 class="group-title">Games</h3>
+            <span class="group-desc">Text adventures and interactive coastal experiments.</span>
+          </div>
+
+          <div class="group-cards">
+
+            <!-- 18. SAIL AWAY -->
+            <article class="project-card" data-category="games" data-keywords="sail away south sound 1850 zork text adventure puget sound inside passage sitka sailing boat game olympia">
+              <div class="card-thumb">
+                <a href="https://thecorcoran.github.io/sailaway/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                  <img src="assets/previews/sailaway.svg" alt="Sail Away text adventure preview" loading="lazy" class="thumb-img" width="800" height="500">
+                </a>
+              </div>
+
+              <div class="card-main">
+                <div class="card-meta-line">
+                  <span class="badge-tag">Text Adventure · 1850</span>
+                  <span class="badge-status live-status">Playable · On Hold</span>
+                </div>
+                <h4 class="project-title">
+                  <a href="https://thecorcoran.github.io/sailaway/" target="_blank" rel="noopener noreferrer">
+                    Sail Away
+                  </a>
+                </h4>
+                <p class="project-description">
+                  A Zork-style 1850 sailing text adventure from Olympia to Sitka along the Inside Passage, with real tides, weather, coastal hazards, vessel upgrades, and an earned instrument strip. Currently sunset and playable as-is.
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="https://github.com/thecorcoran/sailaway" target="_blank" rel="noopener noreferrer" class="link-repo">
+                  <i class="fa-brands fa-github"></i> Repository
+                </a>
+                <a href="https://thecorcoran.github.io/sailaway/" target="_blank" rel="noopener noreferrer" class="btn-action">
+                  <span>Play Game</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
       </div>
 
       <!-- EMPTY STATE FOR SEARCH -->
@@ -822,6 +873,7 @@
               <option value="AdaWriter E-Paper">AdaWriter (E-Paper Hardware)</option>
               <option value="Project Morada">Project Morada</option>
               <option value="wordgoal">wordgoal (Printable Word-Count Tracker)</option>
+              <option value="Sail Away">Sail Away (1850 Sailing Text Adventure)</option>
             </select>
           </div>
 
