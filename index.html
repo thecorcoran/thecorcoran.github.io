@@ -94,7 +94,7 @@
       <!-- FILTER TABS -->
       <div class="filter-bar" role="tablist" aria-label="Project categories">
         <button class="filter-pill active" data-category="all" role="tab" aria-selected="true">
-          All Works <span class="pill-count" id="count-all">20</span>
+          All Works <span class="pill-count" id="count-all">21</span>
         </button>
         <button class="filter-pill" data-category="curriculum" role="tab" aria-selected="false">
           Curriculums and Supports <span class="pill-count">7</span>
@@ -110,6 +110,9 @@
         </button>
         <button class="filter-pill" data-category="games" role="tab" aria-selected="false">
           Games <span class="pill-count">3</span>
+        </button>
+        <button class="filter-pill" data-category="sprite-games" role="tab" aria-selected="false">
+          Sprite Games <span class="pill-count">1</span>
         </button>
       </div>
 
@@ -855,6 +858,54 @@
           </div>
         </div>
 
+        <!-- ==========================================
+             CATEGORY 6: SPRITE GAMES
+             ========================================== -->
+        <div class="category-group" data-group="sprite-games">
+          <div class="group-header">
+            <span class="group-num">VI.</span>
+            <h3 class="group-title">Sprite Games</h3>
+            <span class="group-desc">Sprite-stacked 2.5D worlds and arcade experiments in the browser.</span>
+          </div>
+
+          <div class="group-cards">
+
+            <!-- 21. PAUL BUNYAN: OLYMPIC TIMBER (LOGGER GAME) -->
+            <article class="project-card" data-category="sprite-games" data-keywords="logger game logging game paul bunyan olympic timber babe blue ox sprite stacked 2.5d forest game pacific northwest mount rainier st helens golden spruce lumberjack">
+              <div class="card-thumb">
+                <a href="https://thecorcoran.github.io/LoggingGame/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                  <img src="assets/previews/logging-game.svg" alt="Paul Bunyan: Olympic Timber sprite-stacked 2.5D game preview" loading="lazy" class="thumb-img" width="800" height="500">
+                </a>
+              </div>
+
+              <div class="card-main">
+                <div class="card-meta-line">
+                  <span class="badge-tag">Sprite-Stacked 2.5D · Logging</span>
+                  <span class="badge-status live-status">Playable</span>
+                </div>
+                <h4 class="project-title">
+                  <a href="https://thecorcoran.github.io/LoggingGame/" target="_blank" rel="noopener noreferrer">
+                    Paul Bunyan: Olympic Timber
+                  </a>
+                </h4>
+                <p class="project-description">
+                  A sprite-stacked 2.5D logging game set across a chunk-streamed Olympic Peninsula framed by Mount Rainier and Mount St. Helens. Ride Babe the Blue Ox, clear timber contracts, build camp upgrades, and search the wilds for the Golden Spruce before winter arrives.
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="https://github.com/thecorcoran/LoggingGame" target="_blank" rel="noopener noreferrer" class="link-repo">
+                  <i class="fa-brands fa-github"></i> Repository
+                </a>
+                <a href="https://thecorcoran.github.io/LoggingGame/" target="_blank" rel="noopener noreferrer" class="btn-action">
+                  <span>Play Game</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
       </div>
 
       <!-- EMPTY STATE FOR SEARCH -->
@@ -942,6 +993,7 @@
               <option value="Little Hollywood">Little Hollywood (1931 Text Adventure)</option>
               <option value="Story Cave">Story Cave (Kids Text Game &amp; Story Maker)</option>
               <option value="Sail Away">Sail Away (1850 Sailing Text Adventure)</option>
+              <option value="Paul Bunyan: Olympic Timber">Paul Bunyan: Olympic Timber (Logger Game)</option>
             </select>
           </div>
 
