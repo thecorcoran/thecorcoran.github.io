@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="mg-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f6f7f4"/>
+      <stop offset="100%" stop-color="#ecf0e8"/>
+    </linearGradient>
+    <linearGradient id="mg-hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f2f6ef"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="800" height="500" fill="url(#mg-bg)"/>
+
+  <!-- Top Header Bar -->
+  <rect x="0" y="0" width="800" height="68" fill="#ffffff"/>
+  <line x1="0" y1="68" x2="800" y2="68" stroke="#d5ddd3" stroke-width="1"/>
+
+  <!-- Brand Mark -->
+  <rect x="36" y="16" width="36" height="36" rx="10" fill="#2563eb"/>
+  <text x="54" y="40" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700">M</text>
+  <text x="84" y="32" fill="#1c2420" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="700">MindGarden Games</text>
+  <text x="84" y="49" fill="#52615a" font-family="Inter, system-ui, sans-serif" font-size="11">Calm, intellectually satisfying puzzles for ages 6–14</text>
+
+  <!-- Header Pills -->
+  <rect x="526" y="22" width="86" height="24" rx="12" fill="#dcfce7"/>
+  <text x="569" y="38" text-anchor="middle" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">70 Puzzles</text>
+  <rect x="622" y="22" width="142" height="24" rx="8" fill="#eef1ea" stroke="#d5ddd3"/>
+  <text x="693" y="38" text-anchor="middle" fill="#1c2420" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Parent &amp; Teacher View</text>
+
+  <!-- Hero Card -->
+  <rect x="36" y="86" width="728" height="114" rx="16" fill="url(#mg-hero)" stroke="#d5ddd3"/>
+  <text x="62" y="120" fill="#1c2420" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700">Think deeply, at your own pace.</text>
+  <text x="62" y="143" fill="#52615a" font-family="Inter, system-ui, sans-serif" font-size="12.5">No countdown timers, no streaks, and no loot boxes. Built to reward curiosity &amp; reasoning.</text>
+
+  <!-- Principle Pills -->
+  <rect x="62" y="160" width="90" height="24" rx="12" fill="#e6efff"/>
+  <text x="107" y="176" text-anchor="middle" fill="#2563eb" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Zero Timers</text>
+  <rect x="160" y="160" width="114" height="24" rx="12" fill="#e6efff"/>
+  <text x="217" y="176" text-anchor="middle" fill="#2563eb" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">No Dark Patterns</text>
+  <rect x="282" y="160" width="84" height="24" rx="12" fill="#e6efff"/>
+  <text x="324" y="176" text-anchor="middle" fill="#2563eb" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Ages 6–14</text>
+
+  <!-- CTA Button -->
+  <rect x="596" y="156" width="144" height="30" rx="9" fill="#2563eb"/>
+  <text x="668" y="175" text-anchor="middle" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="600">Pick a Puzzle for Me</text>
+
+  <!-- Puzzle Engine Cards Grid (3 columns) -->
+  <!-- Card 1: Number Balance -->
+  <g transform="translate(36, 220)">
+    <rect width="228" height="246" rx="14" fill="#ffffff" stroke="#d5ddd3"/>
+    <rect x="14" y="14" width="200" height="114" rx="10" fill="#eef4ec"/>
+    <!-- Balance Scale Graphic -->
+    <line x1="114" y1="36" x2="114" y2="108" stroke="#52615a" stroke-width="3" stroke-linecap="round"/>
+    <polygon points="94,112 134,112 124,104 104,104" fill="#52615a"/>
+    <line x1="54" y1="54" x2="174" y2="54" stroke="#1c2420" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="114" cy="54" r="5" fill="#2563eb"/>
+    <!-- Left pan -->
+    <line x1="66" y1="54" x2="54" y2="82" stroke="#7c8f85" stroke-width="1.5"/>
+    <line x1="66" y1="54" x2="78" y2="82" stroke="#7c8f85" stroke-width="1.5"/>
+    <rect x="46" y="82" width="40" height="8" rx="4" fill="#2563eb"/>
+    <rect x="53" y="64" width="26" height="18" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="66" y="77" text-anchor="middle" fill="#1c2420" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">3+5</text>
+    <!-- Right pan -->
+    <line x1="162" y1="54" x2="150" y2="82" stroke="#7c8f85" stroke-width="1.5"/>
+    <line x1="162" y1="54" x2="174" y2="82" stroke="#7c8f85" stroke-width="1.5"/>
+    <rect x="142" y="82" width="40" height="8" rx="4" fill="#15803d"/>
+    <rect x="150" y="64" width="24" height="18" rx="4" fill="#ffffff" stroke="#15803d" stroke-width="1.5"/>
+    <text x="162" y="77" text-anchor="middle" fill="#1c2420" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700">8</text>
+
+    <rect x="14" y="142" width="102" height="20" rx="10" fill="#dcfce7"/>
+    <text x="65" y="156" text-anchor="middle" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600">Number Sense</text>
+    <text x="14" y="186" fill="#1c2420" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700">Number Balance</text>
+    <text x="14" y="206" fill="#52615a" font-family="Inter, system-ui, sans-serif" font-size="11.5">Equivalence, weights, and</text>
+    <text x="14" y="222" fill="#52615a" font-family="Inter, system-ui, sans-serif" font-size="11.5">algebraic reasoning.</text>
+  </g>
+
+  <!-- Card 2: Starlight Grid -->
+  <g transform="translate(286, 220)">
+    <rect width="228" height="246" rx="14" fill="#ffffff" stroke="#d5ddd3"/>
+    <rect x="14" y="14" width="200" height="114" rx="10" fill="#16222e"/>
+    <!-- Subtle grid & constellation -->
+    <g stroke="#2a3f52" stroke-width="1">
+      <line x1="48" y1="30" x2="180" y2="30"/>
+      <line x1="48" y1="57" x2="180" y2="57"/>
+      <line x1="48" y1="84" x2="180" y2="84"/>
+      <line x1="48" y1="111" x2="180" y2="111"/>
+      <line x1="48" y1="30" x2="48" y2="111"/>
+      <line x1="92" y1="30" x2="92" y2="111"/>
+      <line x1="136" y1="30" x2="136" y2="111"/>
+      <line x1="180" y1="30" x2="180" y2="111"/>
+    </g>
+    <polyline points="48,84 92,57 136,84 180,30" fill="none" stroke="#60a5fa" stroke-width="2.5"/>
+    <circle cx="48" cy="84" r="5" fill="#fbbf24"/>
+    <circle cx="92" cy="57" r="6" fill="#60a5fa"/>
+    <circle cx="136" cy="84" r="5" fill="#fbbf24"/>
+    <circle cx="180" cy="30" r="6" fill="#4ade80"/>
+
+    <rect x="14" y="142" width="96" height="20" rx="10" fill="#e6efff"/>
+    <text x="62" y="156" text-anchor="middle" fill="#2563eb" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600">Spatial Logic</text>
+    <text x="14" y="186" fill="#1c2420" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700">Starlight Grid</text>
+    <text x="14" y="206" fill="#52615a" font-family="Inter, system-ui, sans-serif" font-size="11.5">Coordinate geometry and</text>
+    <text x="14" y="222" fill="#52615a" font-family="Inter, system-ui, sans-serif" font-size="11.5">visual pattern discovery.</text>
+  </g>
+
+  <!-- Card 3: Logic & Flow -->
+  <g transform="translate(536, 220)">
+    <rect width="228" height="246" rx="14" fill="#ffffff" stroke="#d5ddd3"/>
+    <rect x="14" y="14" width="200" height="114" rx="10" fill="#f5f3ec"/>
+    <!-- Logic Matrix Graphic -->
+    <g transform="translate(46, 28)">
+      <rect x="0" y="0" width="38" height="26" rx="5" fill="#ffffff" stroke="#d5ddd3"/>
+      <rect x="46" y="0" width="38" height="26" rx="5" fill="#dcfce7" stroke="#15803d"/>
+      <text x="65" y="17" text-anchor="middle" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">✓</text>
+      <rect x="92" y="0" width="38" height="26" rx="5" fill="#ffffff" stroke="#d5ddd3"/>
+
+      <rect x="0" y="32" width="38" height="26" rx="5" fill="#dcfce7" stroke="#15803d"/>
+      <text x="19" y="49" text-anchor="middle" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">✓</text>
+      <rect x="46" y="32" width="38" height="26" rx="5" fill="#ffffff" stroke="#d5ddd3"/>
+      <rect x="92" y="32" width="38" height="26" rx="5" fill="#ffffff" stroke="#d5ddd3"/>
+
+      <rect x="0" y="64" width="38" height="26" rx="5" fill="#ffffff" stroke="#d5ddd3"/>
+      <rect x="46" y="64" width="38" height="26" rx="5" fill="#ffffff" stroke="#d5ddd3"/>
+      <rect x="92" y="64" width="38" height="26" rx="5" fill="#e6efff" stroke="#2563eb"/>
+      <text x="111" y="81" text-anchor="middle" fill="#2563eb" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="700">?</text>
+    </g>
+
+    <rect x="14" y="142" width="114" height="20" rx="10" fill="#fef3c7"/>
+    <text x="71" y="156" text-anchor="middle" fill="#b45309" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600">Deductive Logic</text>
+    <text x="14" y="186" fill="#1c2420" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700">Logic &amp; Investigation</text>
+    <text x="14" y="206" fill="#52615a" font-family="Inter, system-ui, sans-serif" font-size="11.5">10 engines across 8 core</text>
+    <text x="14" y="222" fill="#52615a" font-family="Inter, system-ui, sans-serif" font-size="11.5">cognitive skills.</text>
+  </g>
+</svg>

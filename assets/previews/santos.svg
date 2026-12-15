@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="st-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="100%" stop-color="#F2ECE1"/>
+    </linearGradient>
+    <linearGradient id="st-gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E0B665"/>
+      <stop offset="100%" stop-color="#B68134"/>
+    </linearGradient>
+    <linearGradient id="st-indigo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#293E59"/>
+      <stop offset="100%" stop-color="#1A293D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Parchment Background -->
+  <rect width="800" height="500" fill="url(#st-bg)"/>
+
+  <!-- Sticky Archival Header -->
+  <rect x="0" y="0" width="800" height="106" fill="#FAF7F2"/>
+  <line x1="0" y1="106" x2="800" y2="106" stroke="#E4DACB" stroke-width="1"/>
+
+  <!-- Terracotta Brand Mark -->
+  <rect x="36" y="18" width="38" height="38" rx="10" fill="#A34828"/>
+  <path d="M49,28 L61,28 L61,46 L55,42 L49,46 Z" fill="none" stroke="#FAF7F2" stroke-width="2" stroke-linejoin="round"/>
+
+  <text x="86" y="36" fill="#231F1D" font-family="Georgia, 'Cormorant Garamond', serif" font-size="22" font-weight="700">Santos &amp; Retablos</text>
+  <text x="86" y="52" fill="#7A6E62" font-family="Inter, system-ui, sans-serif" font-size="11">Pictorial Directory of Devotional Folk Art</text>
+
+  <!-- Search Box -->
+  <rect x="524" y="21" width="240" height="32" rx="10" fill="#FFFFFF" stroke="#DDD2C2"/>
+  <circle cx="542" cy="37" r="5" fill="none" stroke="#8E8072" stroke-width="1.6"/>
+  <line x1="546" y1="41" x2="550" y2="45" stroke="#8E8072" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="558" y="41" fill="#8E8072" font-family="Inter, system-ui, sans-serif" font-size="11.5">Search saints, attributes, regions...</text>
+
+  <!-- Navigation Tabs -->
+  <line x1="36" y1="67" x2="764" y2="67" stroke="#EDE5D9" stroke-width="1"/>
+  <rect x="36" y="74" width="76" height="24" rx="7" fill="#231F1D"/>
+  <text x="54" y="90" fill="#FAF7F2" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">All</text>
+  <rect x="74" y="78" width="30" height="16" rx="8" fill="#ffffff" fill-opacity="0.2"/>
+  <text x="89" y="90" text-anchor="middle" fill="#FAF7F2" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600">554</text>
+
+  <text x="132" y="90" fill="#5C534A" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="500">Retablos</text>
+  <text x="206" y="90" fill="#5C534A" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="500">Bultos</text>
+  <text x="268" y="90" fill="#5C534A" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="500">Peruvian Retablos</text>
+  <text x="764" y="90" text-anchor="end" fill="#7A6E62" font-family="Inter, system-ui, sans-serif" font-size="11">46 Saints · New Mexico · Mexico · Andes</text>
+
+  <!-- Three Gallery Cards -->
+  <!-- Card 1: New Mexican Retablo -->
+  <g transform="translate(36, 128)">
+    <rect width="228" height="340" rx="14" fill="#FFFFFF" stroke="#E4DACB"/>
+    <rect x="14" y="14" width="200" height="218" rx="10" fill="#EFE8DC"/>
+    <!-- Pine panel retablo -->
+    <rect x="44" y="28" width="140" height="190" rx="6" fill="#7A3521" stroke="#4D2114" stroke-width="3"/>
+    <rect x="54" y="38" width="120" height="170" rx="3" fill="#F4EAD5"/>
+    <!-- Arch & halo -->
+    <path d="M62,200 L62,92 A52,52 0 0,1 166,92 L166,200 Z" fill="url(#st-indigo)"/>
+    <circle cx="114" cy="90" r="24" fill="none" stroke="url(#st-gold)" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <circle cx="114" cy="90" r="14" fill="#E8C69B"/>
+    <!-- Cloak silhouette -->
+    <path d="M84,200 Q90,126 114,116 Q138,126 144,200 Z" fill="#A34828"/>
+    <path d="M98,200 Q104,136 114,126 Q124,136 130,200 Z" fill="#E0B665" opacity="0.85"/>
+    <!-- Corner botanical rosettes -->
+    <circle cx="64" cy="48" r="5" fill="#A34828"/>
+    <circle cx="164" cy="48" r="5" fill="#A34828"/>
+
+    <rect x="14" y="246" width="62" height="20" rx="10" fill="#F4E5DC"/>
+    <text x="45" y="260" text-anchor="middle" fill="#A34828" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600">Retablo</text>
+    <text x="86" y="260" fill="#7A6E62" font-family="Inter, system-ui, sans-serif" font-size="10.5">New Mexico</text>
+    <text x="14" y="290" fill="#231F1D" font-family="Georgia, 'Cormorant Garamond', serif" font-size="17" font-weight="700">San Miguel Arcángel</text>
+    <text x="14" y="310" fill="#6B5F53" font-family="Inter, system-ui, sans-serif" font-size="11">Pigment on gessoed pine</text>
+    <text x="14" y="325" fill="#8E8072" font-family="Inter, system-ui, sans-serif" font-size="10.5">Scales · Sword · Wings</text>
+  </g>
+
+  <!-- Card 2: Carved Bulto -->
+  <g transform="translate(286, 128)">
+    <rect width="228" height="340" rx="14" fill="#FFFFFF" stroke="#E4DACB"/>
+    <rect x="14" y="14" width="200" height="218" rx="10" fill="#EBE3D5"/>
+    <!-- Pedestal & Carved Wood Santo Bulto -->
+    <rect x="64" y="198" width="100" height="16" rx="3" fill="#5A3924"/>
+    <rect x="74" y="186" width="80" height="12" rx="2" fill="#754C30"/>
+    <!-- Sunburst halo -->
+    <circle cx="114" cy="70" r="26" fill="none" stroke="#C89D54" stroke-width="2" stroke-dasharray="3 4"/>
+    <!-- Head & shoulders -->
+    <circle cx="114" cy="72" r="13" fill="#E3BC91"/>
+    <!-- Carved robe -->
+    <path d="M84,186 L96,94 Q114,84 132,94 L144,186 Z" fill="#3B4E3C"/>
+    <path d="M100,186 L106,102 L122,102 L128,186 Z" fill="#C89D54" opacity="0.45"/>
+    <!-- Staff / Lily -->
+    <line x1="146" y1="62" x2="140" y2="186" stroke="#8F6238" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="146" cy="58" r="6" fill="#FAF7F2" stroke="#C89D54" stroke-width="1.5"/>
+
+    <rect x="14" y="246" width="54" height="20" rx="10" fill="#E6EFE7"/>
+    <text x="41" y="260" text-anchor="middle" fill="#325937" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600">Bulto</text>
+    <text x="78" y="260" fill="#7A6E62" font-family="Inter, system-ui, sans-serif" font-size="10.5">New Mexico</text>
+    <text x="14" y="290" fill="#231F1D" font-family="Georgia, 'Cormorant Garamond', serif" font-size="17" font-weight="700">San José Patriarca</text>
+    <text x="14" y="310" fill="#6B5F53" font-family="Inter, system-ui, sans-serif" font-size="11">Carved cottonwood &amp; gesso</text>
+    <text x="14" y="325" fill="#8E8072" font-family="Inter, system-ui, sans-serif" font-size="10.5">Flowering Staff · Crown</text>
+  </g>
+
+  <!-- Card 3: Peruvian Retablo Ayacuchano -->
+  <g transform="translate(536, 128)">
+    <rect width="228" height="340" rx="14" fill="#FFFFFF" stroke="#E4DACB"/>
+    <rect x="14" y="14" width="200" height="218" rx="10" fill="#EFE8DC"/>
+    <!-- Open-door Andean Retablo Box -->
+    <!-- Left door -->
+    <polygon points="34,62 66,72 66,204 34,214" fill="#A34828" stroke="#6E2D17" stroke-width="2"/>
+    <circle cx="50" cy="112" r="7" fill="#E0B665"/>
+    <circle cx="50" cy="158" r="7" fill="#FAF7F2"/>
+    <!-- Right door -->
+    <polygon points="194,62 162,72 162,204 194,214" fill="#A34828" stroke="#6E2D17" stroke-width="2"/>
+    <circle cx="178" cy="112" r="7" fill="#E0B665"/>
+    <circle cx="178" cy="158" r="7" fill="#FAF7F2"/>
+    <!-- Crowned center box -->
+    <polygon points="66,72 114,38 162,72" fill="#293E59" stroke="#6E2D17" stroke-width="2"/>
+    <circle cx="114" cy="59" r="6" fill="#E0B665"/>
+    <rect x="66" y="72" width="96" height="132" fill="#FAF3E6" stroke="#6E2D17" stroke-width="2"/>
+    <!-- Two tiers inside -->
+    <line x1="66" y1="138" x2="162" y2="138" stroke="#6E2D17" stroke-width="3"/>
+    <!-- Upper tier figures -->
+    <circle cx="94" cy="96" r="8" fill="#E0B665"/>
+    <rect x="86" y="106" width="16" height="28" rx="4" fill="#293E59"/>
+    <circle cx="134" cy="96" r="8" fill="#E0B665"/>
+    <rect x="126" y="106" width="16" height="28" rx="4" fill="#A34828"/>
+    <!-- Lower tier figures -->
+    <circle cx="88" cy="162" r="7" fill="#E3BC91"/>
+    <rect x="81" y="170" width="14" height="28" rx="3" fill="#3B6E5C"/>
+    <circle cx="114" cy="158" r="7" fill="#E3BC91"/>
+    <rect x="107" y="166" width="14" height="32" rx="3" fill="#A34828"/>
+    <circle cx="140" cy="162" r="7" fill="#E3BC91"/>
+    <rect x="133" y="170" width="14" height="28" rx="3" fill="#293E59"/>
+
+    <rect x="14" y="246" width="108" height="20" rx="10" fill="#E6ECF4"/>
+    <text x="68" y="260" text-anchor="middle" fill="#293E59" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="600">Peruvian Retablo</text>
+    <text x="132" y="260" fill="#7A6E62" font-family="Inter, system-ui, sans-serif" font-size="10.5">Andes</text>
+    <text x="14" y="290" fill="#231F1D" font-family="Georgia, 'Cormorant Garamond', serif" font-size="17" font-weight="700">Retablo Ayacuchano</text>
+    <text x="14" y="310" fill="#6B5F53" font-family="Inter, system-ui, sans-serif" font-size="11">Tiered wooden altar box</text>
+    <text x="14" y="325" fill="#8E8072" font-family="Inter, system-ui, sans-serif" font-size="10.5">Iconography · Folk Tradition</text>
+  </g>
+</svg>
