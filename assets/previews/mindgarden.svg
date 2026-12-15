@@ -25,7 +25,7 @@
 
   <!-- Header Pills -->
   <rect x="526" y="22" width="86" height="24" rx="12" fill="#dcfce7"/>
-  <text x="569" y="38" text-anchor="middle" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">70 Puzzles</text>
+  <text x="569" y="38" text-anchor="middle" fill="#15803d" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">100 Puzzles</text>
   <rect x="622" y="22" width="142" height="24" rx="8" fill="#eef1ea" stroke="#d5ddd3"/>
   <text x="693" y="38" text-anchor="middle" fill="#1c2420" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600">Parent &amp; Teacher View</text>
 
