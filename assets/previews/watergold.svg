@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07131e"/>
+      <stop offset="55%" stop-color="#132c45"/>
+      <stop offset="100%" stop-color="#3b6e94"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d4266"/>
+      <stop offset="35%" stop-color="#092b45"/>
+      <stop offset="80%" stop-color="#06192b"/>
+      <stop offset="100%" stop-color="#030d17"/>
+    </linearGradient>
+    <linearGradient id="seabed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a241c"/>
+      <stop offset="100%" stop-color="#12100d"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe17d" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f6c032" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="lightRay" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8be4ff" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#8be4ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bargeHull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#92400e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Bering Sea Sky -->
+  <rect width="800" height="205" fill="url(#sky)"/>
+  <!-- Arctic sunset glow -->
+  <ellipse cx="180" cy="192" rx="210" ry="48" fill="#f6c032" opacity="0.18"/>
+
+  <!-- Seward Peninsula / Nome Coastal Peaks -->
+  <polygon points="0,205 70,128 165,176 260,104 365,172 475,118 585,178 690,110 800,162 800,205" fill="#18324a"/>
+  <polygon points="70,128 48,150 68,146 82,155 96,144" fill="#e0f2fe" opacity="0.82"/>
+  <polygon points="260,104 228,136 252,130 270,142 294,128" fill="#e0f2fe" opacity="0.88"/>
+  <polygon points="475,118 450,142 472,138 488,148 504,136" fill="#e0f2fe" opacity="0.8"/>
+  <polygon points="690,110 660,138 684,134 702,144 722,132" fill="#e0f2fe" opacity="0.86"/>
+
+  <!-- Low Tundra Shoreline -->
+  <path d="M0,205 L0,184 Q140,170 290,188 Q460,198 630,178 Q720,170 800,182 L800,205 Z" fill="#0f2336"/>
+
+  <!-- Ocean Cross-Section -->
+  <rect y="200" width="800" height="300" fill="url(#water)"/>
+
+  <!-- Underwater Light Rays -->
+  <polygon points="180,202 260,202 320,445 145,445" fill="url(#lightRay)"/>
+  <polygon points="440,202 530,202 605,445 400,445" fill="url(#lightRay)"/>
+
+  <!-- Surface Waves -->
+  <path d="M0,202 Q40,195 80,202 T160,202 T240,202 T320,202 T400,202 T480,202 T560,202 T640,202 T720,202 T800,202 L800,214 L0,214 Z" fill="#38bdf8" opacity="0.26"/>
+  <path d="M0,202 Q40,195 80,202 T160,202 T240,202 T320,202 T400,202 T480,202 T560,202 T640,202 T720,202 T800,202" fill="none" stroke="#bae6fd" stroke-width="2" opacity="0.65"/>
+
+  <!-- Drifting Sea Ice Floe (hinting at Winter Ice Season) -->
+  <g transform="translate(650, 198)">
+    <polygon points="-58,4 -42,-8 44,-6 62,4 50,14 -48,14" fill="#e0f2fe" opacity="0.9"/>
+    <polygon points="-48,14 50,14 40,24 -38,22" fill="#8be4ff" opacity="0.55"/>
+  </g>
+
+  <!-- Bering Sea Seabed & Paystreak Trench -->
+  <path d="M0,435 Q120,418 240,442 Q380,464 510,436 Q650,414 800,432 L800,500 L0,500 Z" fill="url(#seabed)"/>
+  <path d="M0,452 Q180,440 360,468 Q560,454 800,462 L800,500 L0,500 Z" fill="#0d0b08" opacity="0.72"/>
+
+  <!-- Golden Paystreak Glow on Seabed -->
+  <ellipse cx="410" cy="456" rx="145" ry="22" fill="url(#goldGlow)"/>
+
+  <!-- Gold Nuggets & Flakes on Seabed -->
+  <g>
+    <polygon points="338,452 346,447 353,453 347,459 339,457" fill="#f6c032" stroke="#ffe17d" stroke-width="1"/>
+    <polygon points="366,458 375,452 384,457 379,465 368,464" fill="#f6c032" stroke="#ffe17d" stroke-width="1.2"/>
+    <polygon points="416,456 424,450 432,455 428,463 418,462" fill="#f6c032" stroke="#ffe17d" stroke-width="1.1"/>
+    <polygon points="452,447 459,443 465,448 460,453" fill="#ffe17d"/>
+    <circle cx="356" cy="462" r="2.2" fill="#ffe17d"/>
+    <circle cx="395" cy="460" r="2.6" fill="#ffe17d"/>
+    <circle cx="440" cy="454" r="2.2" fill="#ffe17d"/>
+    <circle cx="476" cy="446" r="2" fill="#f6c032"/>
+    <circle cx="318" cy="448" r="2" fill="#f6c032"/>
+  </g>
+
+  <!-- Seabed Cobbles & Boulders -->
+  <g fill="#374151" opacity="0.85">
+    <ellipse cx="148" cy="442" rx="22" ry="11"/>
+    <ellipse cx="268" cy="452" rx="16" ry="8"/>
+    <ellipse cx="536" cy="442" rx="24" ry="11"/>
+    <ellipse cx="634" cy="434" rx="18" ry="9"/>
+  </g>
+
+  <!-- Suction Dredge Hose from Barge to Diver -->
+  <path d="M388,208 C392,285 335,340 374,418" fill="none" stroke="#1e293b" stroke-width="11" stroke-linecap="round"/>
+  <path d="M388,208 C392,285 335,340 374,418" fill="none" stroke="#475569" stroke-width="7" stroke-linecap="round" stroke-dasharray="6 4"/>
+  <!-- Surface-Supplied Air Umbilical -->
+  <path d="M342,208 C326,282 310,342 356,396" fill="none" stroke="#facc15" stroke-width="2.4" opacity="0.88"/>
+
+  <!-- Commercial Suction Dredge Barge -->
+  <g transform="translate(345, 198)">
+    <!-- Waterline shadow -->
+    <ellipse cx="0" cy="7" rx="88" ry="7" fill="#030d17" opacity="0.55"/>
+    <!-- Sluice Box & Hopper -->
+    <polygon points="10,-36 74,-22 72,-13 8,-27" fill="#64748b" stroke="#cbd5e1" stroke-width="1.5"/>
+    <line x1="22" y1="-31" x2="22" y2="-23" stroke="#f6c032" stroke-width="2"/>
+    <line x1="36" y1="-28" x2="36" y2="-20" stroke="#f6c032" stroke-width="2"/>
+    <line x1="50" y1="-25" x2="50" y2="-17" stroke="#f6c032" stroke-width="2"/>
+    <line x1="64" y1="-22" x2="64" y2="-14" stroke="#f6c032" stroke-width="2"/>
+    <!-- Dredge Pump Engine & Exhaust -->
+    <rect x="-10" y="-34" width="24" height="20" rx="2" fill="#334155" stroke="#94a3b8" stroke-width="1.2"/>
+    <rect x="-2" y="-50" width="4" height="16" fill="#94a3b8"/>
+    <!-- Pilothouse / Dredge Shack -->
+    <rect x="-62" y="-44" width="46" height="30" rx="3" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+    <rect x="-66" y="-48" width="54" height="6" rx="2" fill="#1e293b"/>
+    <rect x="-54" y="-37" width="13" height="11" rx="2" fill="#fde047" opacity="0.92"/>
+    <rect x="-36" y="-37" width="13" height="11" rx="2" fill="#fde047" opacity="0.92"/>
+    <!-- Crane Boom -->
+    <line x1="36" y1="-14" x2="66" y2="-52" stroke="#f59e0b" stroke-width="3"/>
+    <line x1="66" y1="-52" x2="66" y2="-16" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="3 2"/>
+    <!-- Steel Pontoon Barge Hull -->
+    <path d="M-82,-14 L82,-14 L74,8 L-74,8 Z" fill="url(#bargeHull)"/>
+    <path d="M-79,-9 L79,-9 L78,-5 L-78,-5 Z" fill="#fef3c7" opacity="0.9"/>
+    <text x="-46" y="3" fill="#fef3c7" font-family="Inter, system-ui, sans-serif" font-size="7.5" font-weight="800" letter-spacing="0.06em">NOME DREDGE</text>
+  </g>
+
+  <!-- Commercial Diver with Suction Nozzle -->
+  <g transform="translate(362, 405)">
+    <!-- Diver Body (Drysuit) -->
+    <ellipse cx="-14" cy="4" rx="18" ry="8" transform="rotate(14 -14 4)" fill="#1e293b" stroke="#38bdf8" stroke-width="1.4"/>
+    <!-- Legs & Fins -->
+    <path d="M-30,0 L-48,-8 L-58,-4 L-44,4 Z" fill="#0f172a" stroke="#64748b" stroke-width="1"/>
+    <!-- Weight Belt -->
+    <rect x="-18" y="-3" width="6" height="12" rx="1" fill="#f59e0b"/>
+    <!-- Diving Helmet -->
+    <circle cx="6" cy="4" r="9" fill="#facc15" stroke="#fef3c7" stroke-width="1.4"/>
+    <ellipse cx="10" cy="4" rx="4" ry="4.5" fill="#38bdf8" opacity="0.9"/>
+    <!-- Suction Nozzle & Vacuuming Gold Particles -->
+    <line x1="12" y1="14" x2="36" y2="34" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="40" cy="38" r="3" fill="#ffe17d" opacity="0.9"/>
+    <circle cx="46" cy="43" r="2.2" fill="#f6c032" opacity="0.8"/>
+    <circle cx="34" cy="42" r="2" fill="#ffe17d" opacity="0.75"/>
+  </g>
+
+  <!-- Rising Diver Air Bubbles -->
+  <g fill="#bae6fd" opacity="0.55">
+    <circle cx="370" cy="382" r="2.8"/>
+    <circle cx="364" cy="356" r="3.4"/>
+    <circle cx="374" cy="326" r="2.4"/>
+    <circle cx="366" cy="292" r="3"/>
+    <circle cx="372" cy="256" r="2.2"/>
+  </g>
+
+  <!-- Top HUD Overlay (matches in-game dark gold/ice HUD) -->
+  <g transform="translate(18, 16)">
+    <rect width="170" height="44" rx="11" fill="#07131e" fill-opacity="0.9" stroke="#94c3eb" stroke-opacity="0.32"/>
+    <text x="12" y="17" fill="#93b0cc" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="700" letter-spacing="0.06em">NOME · SUMMER</text>
+    <text x="12" y="35" fill="#eef6ff" font-family="Inter, system-ui, sans-serif" font-size="14.5" font-weight="800">DAY 12</text>
+    <text x="80" y="35" fill="#8be4ff" font-family="Inter, system-ui, sans-serif" font-size="11.5" font-weight="700">6 kt SW</text>
+  </g>
+
+  <g transform="translate(198, 16)">
+    <rect width="128" height="44" rx="11" fill="#07131e" fill-opacity="0.9" stroke="#f6c032" stroke-opacity="0.45"/>
+    <text x="12" y="17" fill="#93b0cc" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="700" letter-spacing="0.06em">GOLD HAUL</text>
+    <text x="12" y="35" fill="#f6c032" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="800">4.82 oz</text>
+  </g>
+
+  <g transform="translate(336, 16)">
+    <rect width="122" height="44" rx="11" fill="#07131e" fill-opacity="0.9" stroke="#94c3eb" stroke-opacity="0.32"/>
+    <text x="12" y="17" fill="#93b0cc" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="700" letter-spacing="0.06em">BANK</text>
+    <text x="12" y="35" fill="#2ed573" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="800">$12,450</text>
+  </g>
+
+  <!-- Right Buyer Contract Badge -->
+  <g transform="translate(604, 16)">
+    <rect width="178" height="44" rx="11" fill="#07131e" fill-opacity="0.9" stroke="#f6c032" stroke-opacity="0.5"/>
+    <text x="12" y="17" fill="#ffe17d" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="700" letter-spacing="0.06em">BUYER CONTRACT</text>
+    <text x="12" y="35" fill="#eef6ff" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="800">4.8 / 6.0 oz</text>
+    <text x="108" y="35" fill="#f6c032" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="800">+$3,500</text>
+  </g>
+</svg>
