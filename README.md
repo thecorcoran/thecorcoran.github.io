@@ -40,5 +40,9 @@ A personal collection of working projects, utilities, and ideas.
 14. **Project Morada** · [Live App](https://thecorcoran.github.io/Morada/) · [GitHub Repo](https://github.com/thecorcoran/Morada)
     - Quiet desktop writing environment modeled on Saint Teresa of Ávila’s *Interior Castle*.
 
+### Emma's Games
+- **Pony Express: Frontier Mail** · [Play](https://thecorcoran.github.io/Emma-PonyMail/) · [GitHub Repo](https://github.com/thecorcoran/Emma-PonyMail)
+  - A pony express riding game designed by Emma: five maps, bandits, weather, and a letter for everyone on the frontier.
+
 ---
 Jonathan M. Corcoran · Pacific Northwest · thecorcoran@gmail.com
