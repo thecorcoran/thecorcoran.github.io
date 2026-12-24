@@ -494,6 +494,13 @@ body.dark-mode .search-wrapper input:focus {
   display: none;
 }
 
+@media (min-width: 680px) {
+  .filter-bar {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+}
+
 .filter-pill {
   display: inline-flex;
   align-items: center;

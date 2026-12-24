@@ -4,49 +4,81 @@ A personal collection of working projects, utilities, and ideas.
 
 ## Projects & Working Ideas
 
-### I. Curriculums and Supports
-1. **The Curriculum of the River** · [Live Site](https://thecorcoran.github.io/MS-Math/) · [GitHub Repo](https://github.com/thecorcoran/MS-Math)
-   - A 3-year classical middle school mathematics curriculum built on 17" × 11" landscape broadsheets, Socratic sequences, and Thomistic abstraction.
-2. **Great Books Audio Directory** · [Live Directory](https://thecorcoran.github.io/GreatBooks/) · [GitHub Repo](https://github.com/thecorcoran/GreatBooks)
-   - A 4-year classical literature and audio directory aligned with the Angelicum Academy / Great Books Program sequence (Grades 9–12 / 8 semesters).
-3. **Mini-Book Maker** · [Live App](https://thecorcoran.github.io/MiniBook/) · [GitHub Repo](https://github.com/thecorcoran/MiniBook)
-   - In-browser print utility formatting 8-page foldable decodable pocket books from a single sheet of paper.
-4. **Weekly Schedule Planner (OnTheFrig)** · [Live App](https://thecorcoran.github.io/OnTheFrig/) · [GitHub Repo](https://github.com/thecorcoran/OnTheFrig)
-   - Minimalist weekly time-blocking and household routine planner formatted for the refrigerator.
-5. **Heirloom Seed Envelope Maker** · [Live App](https://thecorcoran.github.io/SeedPacket/) · [GitHub Repo](https://github.com/thecorcoran/SeedPacket)
-   - Parametric papercraft seed envelope maker with tapeless and cut folding patterns, botanical taxonomy lookup, and vintage typography.
+### I. Curriculum & Learning
+- **The Curriculum of the River** · [Open](https://thecorcoran.github.io/MS-Math/) · [GitHub Repo](https://github.com/thecorcoran/MS-Math)
+  - A 3-year classical middle school mathematics curriculum built on 17" × 11" landscape broadsheets synthesizing geometric intuition, arithmetic precision, and Thomistic abstraction.
+- **Great Books Audio Directory** · [Open](https://thecorcoran.github.io/GreatBooks/) · [GitHub Repo](https://github.com/thecorcoran/GreatBooks)
+  - A curated 4-year classical literature and audio directory aligned with the Angelicum Academy / Great Books Program sequence across 8 semesters.
+- **Little Books (formerly Mini-Book Maker)** · [Open](https://learningfolk.com/little-books/)
+  - Decodable readers a child can own. Each prints on one sheet of paper, cut once and folded into eight pages, with room to draw a picture for every page. You can change the words to make your own.
+- **Story Cave** · [Open](https://learningfolk.com/reading/story-cave/)
+  - Text adventures for new readers, graded by reading stage, beginning with stories like The Sleepy Dragon. Children can also write and share adventures of their own.
+- **Story Desk** · [Open](https://thecorcoran.github.io/StoryDesk/) · [GitHub Repo](https://github.com/thecorcoran/StoryDesk)
+  - An installable, offline-capable storytelling desk for children to draw pictures, write prose, and record audio narrations with multi-child local profiles.
+- **Fact Garden** · [Open](https://learningfolk.com/number/fact-garden/)
+  - A multiplication facts game (0×0 to 12×12). Every fact is a plant that grows from seed to bloom as a child comes to know it, with short daily practice.
+- **MindGarden Games** · [Open](https://thecorcoran.github.io/mindgarden/) · [GitHub Repo](https://github.com/thecorcoran/mindgarden)
+  - A calm, guilt-free suite of 100 educational puzzles across 10 engines and 8 cognitive skills—with zero countdown timers, no streaks, and no dark patterns—plus a private Parent & Teacher progress overview.
+- **On The Frig: Weekly Planner** · [Open](https://learningfolk.com/week/)
+  - A weekly schedule for the whole family. Add lessons, chores and prayers, give each one a picture so young children can read it, and print the week on one sheet for the fridge.
 
 ### II. Digital Reading Room
-6. **The Gabriel Marcel Reader** · [Live Reader](https://thecorcoran.github.io/Marcel-Reader/) · [GitHub Repo](https://github.com/thecorcoran/Marcel-Reader)
-   - Open digital corpus and bilingual reading room for the philosophical and dramatic works of Gabriel Marcel.
-7. **Adventure Books** · [Live App](https://thecorcoran.github.io/adventurebooks/) · [GitHub Repo](https://github.com/thecorcoran/adventurebooks)
-   - Curated digital reading space and audio directory for classical maritime exploration and wilderness journals.
-8. **The G.K. Chesterton Reader** · [Live Reader](https://thecorcoran.github.io/Chesterton-Reader/) · [GitHub Repo](https://github.com/thecorcoran/Chesterton-Reader)
-   - Digital collection, translation suite, and reading room dedicated to the collected apologetics, philosophical essays, and fiction of G.K. Chesterton.
+- **The Gabriel Marcel Reader** · [Open](https://thecorcoran.github.io/Marcel-Reader/) · [GitHub Repo](https://github.com/thecorcoran/Marcel-Reader)
+  - A digital reading room offering parallel French-English text viewing and search across the philosophical essays and dramatic plays of Christian existentialist Gabriel Marcel.
+- **The G.K. Chesterton Reader** · [Open](https://thecorcoran.github.io/Chesterton-Reader/) · [GitHub Repo](https://github.com/thecorcoran/Chesterton-Reader)
+  - A digital collection, translation suite, and reading room dedicated to the collected apologetics, philosophical essays, poetry, and fiction of G.K. Chesterton.
+- **Adventure Books** · [Open](https://thecorcoran.github.io/adventurebooks/) · [GitHub Repo](https://github.com/thecorcoran/adventurebooks)
+  - A clean digital reading space featuring primary source maritime voyages, polar expeditions, mountaineering journals, and wilderness narratives paired with audio recordings.
 
-### III. Directories, Cartography & Civic Policy
-9. **Directory of Catholic Religious Houses** · [Live Directory](https://thecorcoran.github.io/Religious-Houses/) · [GitHub Repo](https://github.com/thecorcoran/Religious-Houses)
-   - An analytical directory and interactive map cataloging verified autonomous abbeys, monasteries, friaries, and convents across the United States.
-10. **Loretta's Ledger** · [Live Site](https://thecorcoran.github.io/Ledger/) · [GitHub Repo](https://github.com/thecorcoran/Ledger)
-    - A local policy publication providing consistent, evidence-based briefs for the City of Olympia and Thurston County, analyzed through subsidiarity, widely held property, and the local economy.
+### III. Directories & Local Policy
+- **Directory of Catholic Religious Houses** · [Open](https://thecorcoran.github.io/Religious-Houses/) · [GitHub Repo](https://github.com/thecorcoran/Religious-Houses)
+  - An analytical directory and interactive map cataloging verified autonomous abbeys, monasteries, friaries, and convents across Latin and Eastern Catholic Churches in the United States.
+- **Santos & Retablos** · [Open](https://thecorcoran.github.io/santos/) · [GitHub Repo](https://github.com/thecorcoran/santos)
+  - A searchable collection of 480 santos: painted retablos, carved bultos, tinwork and Ayacucho boxes. Search by saint or by what you can see, then study the colors, trace the outline, and print a pattern to make one.
+- **Loretta's Ledger** · [Open](https://thecorcoran.github.io/Ledger/) · [GitHub Repo](https://github.com/thecorcoran/Ledger)
+  - A local policy publication providing consistent, evidence-based briefs for the City of Olympia and Thurston County, analyzed through subsidiarity, widely held property, and the local economy.
 
-### IV. Building, Boats & Hardware
-11. **Jeff Spira Boat Design Digital Archive** · [Live Archive](https://thecorcoran.github.io/Spira-Boats/) · [GitHub Repo](https://github.com/thecorcoran/Spira-Boats)
-    - A digital archive collecting and preserving the plywood boat designs, plans, and construction manuals of Jeff Spira.
-12. **Building Our Woodshed: Dispatches for Mom** · [YouTube Playlist](https://youtube.com/playlist?list=PLA4ByYd2SYBedumMs6mpOUhLC3wqhAigT)
-    - A 12-part timber construction build journal of an 8' × 40' single-slope woodshed.
-13. **AdaWriter (v1.4.3)** · [GitHub Repo](https://github.com/thecorcoran/AdaWriter)
-    - Distraction-free writing instrument powered by a Raspberry Pi and 4.2" e-paper display.
-14. **Project Morada** · [Live App](https://thecorcoran.github.io/Morada/) · [GitHub Repo](https://github.com/thecorcoran/Morada)
-    - Quiet desktop writing environment modeled on Saint Teresa of Ávila’s *Interior Castle*.
+### IV. Writing Tools
+- **Project Morada** · [Open](https://thecorcoran.github.io/Morada/) · [GitHub Repo](https://github.com/thecorcoran/Morada)
+  - A quiet desktop writing studio modeled on Saint Teresa of Ávila’s Interior Castle, organizing notes into nested Chambers backed by local Markdown files.
+- **wordgoal** · [Open](https://thecorcoran.github.io/wordgoal/) · [GitHub Repo](https://github.com/thecorcoran/wordgoal)
+  - A single-sheet printable word-count goal tracker with sequential honeycomb and 12-month calendar layouts, optional estimated end date, and PDF, Markdown, and Word exports.
+- **AdaWriter (v1.4.3)** · [Open](https://github.com/thecorcoran/AdaWriter)
+  - A distraction-free, appliance-style writing instrument powered by a Raspberry Pi and a 4.2" e-paper display with physical mechanical keyboard input.
 
-### Emma's Games
-- **Pony Express: Frontier Mail** · [Play](https://thecorcoran.github.io/Emma-PonyMail/) · [GitHub Repo](https://github.com/thecorcoran/Emma-PonyMail)
-  - A pony express riding game designed by Emma: five maps, bandits, weather, and a letter for everyone on the frontier.
+### V. Building & Making
+- **Jeff Spira Boat Design Archive** · [Open](https://thecorcoran.github.io/Spira-Boats/site/) · [GitHub Repo](https://github.com/thecorcoran/Spira-Boats)
+  - A searchable archive of 88 boat designs by Jeff Spira, with study plans, technical bulletins and building guides for his ply-on-frame dories, skiffs, garveys and cruisers.
+- **Building Our Woodshed: Dispatches for Mom** · [Open](https://youtube.com/playlist?list=PLA4ByYd2SYBedumMs6mpOUhLC3wqhAigT)
+  - A 12-part timber construction build journal documenting the framing, rafter math, and hand-raising of an 8' × 40' single-slope woodshed.
+- **Heirloom Seed Envelope Maker** · [Open](https://thecorcoran.github.io/SeedPacket/) · [GitHub Repo](https://github.com/thecorcoran/SeedPacket)
+  - A vintage seed catalog envelope maker and parametric papercraft net generator that designs and prints tapeless and cutout seed envelopes on standard Letter or A4 sheets with automated botanical taxonomy.
 
-### Anna's Games
-- **First Winter** · [Play](https://thecorcoran.github.io/Anna-homegame/) · [GitHub Repo](https://github.com/thecorcoran/Anna-homegame)
-  - A homestead game made by Anna: firewood, garden, kitchen, neighbors, and a slow log train, from Michaelmas to Candlemas.
+### VI. Games
+- **Little Hollywood** · [Open](https://thecorcoran.github.io/littlehollywood/) · [GitHub Repo](https://github.com/thecorcoran/littlehollywood)
+  - A Zork-style 1931 Prohibition text adventure set on Olympia’s Deschutes tide flats. Navigate a live low-to-high tide cycle, three competing factions, 25 locations, and three endings before the city raids at dawn on Day 3.
+- **Little Hollywood: Olympia to Juneau** · [Open](https://thecorcoran.github.io/OlympiaToJuneau/) · [GitHub Repo](https://github.com/thecorcoran/OlympiaToJuneau)
+  - The float town is burning. Save what you can carry, get to the boat, and row ten legs of the Inside Passage to a cousin in Juneau, fishing, crabbing, clamming, and hunting along the way through log booms, whirlpools, fog, Pacific swell, and ice.
+- **Sail Away** · [Open](https://thecorcoran.github.io/sailaway/) · [GitHub Repo](https://github.com/thecorcoran/sailaway)
+  - A Zork-style 1850 sailing text adventure from Olympia to Sitka along the Inside Passage, with real tides, weather, coastal hazards, vessel upgrades, and an earned instrument strip. Currently sunset and playable as-is.
+- **Outlaw Cabin** · [Open](https://thecorcoran.github.io/outlawcabin/) · [GitHub Repo](https://github.com/thecorcoran/outlawcabin)
+  - A turn-based strategy game on the tide flats of Sitka Sound. The Family, The Wild, The Feds and The Tourists all want the same islands, and the tide decides when you can walk between them. Win by best score in 30 turns or by holding every headquarters.
+- **Fort Ross: Thirty Years at Metini** · [Open](https://thecorcoran.github.io/FortRossGame/) · [GitHub Repo](https://github.com/thecorcoran/FortRossGame)
+  - A turn-based strategy game on the Sonoma coast. One turn is one year, and you have thirty. Play as the Russian-American Company, the Kashaya Pomo, the Alutiiq and Unangan hunters, or the Californios, and leave the greatest legacy by 1841.
+- **Alaska Highliner** · [Open](https://thecorcoran.github.io/Highliner/) · [GitHub Repo](https://github.com/thecorcoran/Highliner)
+  - A commercial fishing game about a whole working life. Start with your uncle’s plank skiff, three crab pots and $1,500. Fish the openers, sell your catch, work the slime line when you are broke, fly to Hawaii to rest, and try to out-fish the fleet.
+- **Nome Gold Dredger** · [Open](https://thecorcoran.github.io/WaterGold/) · [GitHub Repo](https://github.com/thecorcoran/WaterGold)
+  - A gold mining game around Nome, Alaska. Send a diver to the bottom of the Bering Sea, dig the beach and the creek claims, wash and pan what you find, and sell it to buy better gear. Watch for ice, walrus and winter.
+- **Paul Bunyan: Olympic Timber** · [Open](https://thecorcoran.github.io/LoggingGame/) · [GitHub Repo](https://github.com/thecorcoran/LoggingGame)
+  - A sprite-stacked 2.5D logging game set across a chunk-streamed Olympic Peninsula framed by Mount Rainier and Mount St. Helens. Ride Babe the Blue Ox, clear timber contracts, build camp upgrades, and search the wilds for the Golden Spruce before winter arrives.
+
+### VII. Emma’s Games
+- **Pony Express: Frontier Mail** · [Open](https://thecorcoran.github.io/Emma-PonyMail/) · [GitHub Repo](https://github.com/thecorcoran/Emma-PonyMail)
+  - Pick a rider and a horse, then carry the mail to the families, shopkeepers, and miners of the frontier. Dodge bandits, wait out dust storms and blizzards, and follow the trail from rural desert to mining town, forest village, river town, and mountain pass. Race the sundown or ride with no timer, on a phone or computer.
+
+### VIII. Anna’s Games
+- **First Winter** · [Open](https://thecorcoran.github.io/Anna-homegame/) · [GitHub Repo](https://github.com/thecorcoran/Anna-homegame)
+  - A young family moves into the grandparents’ house on three acres beside the railroad. Haul firewood, plant the garden, cook supper, visit the neighbors, carve Christmas toys, stop for the Angelus, and wave at the log train. Get everyone from Michaelmas to Candlemas, on a phone or computer.
 
 ---
 Jonathan M. Corcoran · Pacific Northwest · thecorcoran@gmail.com
