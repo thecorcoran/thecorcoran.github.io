@@ -9,10 +9,16 @@ A personal collection of working projects, utilities, and ideas.
   - A 3-year classical middle school mathematics curriculum built on 17" × 11" landscape broadsheets synthesizing geometric intuition, arithmetic precision, and Thomistic abstraction.
 - **Great Books Audio Directory** · [Open](https://thecorcoran.github.io/GreatBooks/) · [GitHub Repo](https://github.com/thecorcoran/GreatBooks)
   - A curated 4-year classical literature and audio directory aligned with the Angelicum Academy / Great Books Program sequence across 8 semesters.
+- **Learning Folk** · [Open](https://learningfolk.com/)
+  - Tools for families, on paper and screen: free games for students, reading, writing and math programs for home, and a planner for the family’s week. Many of the learning projects here now live there.
+- **Sound Studio** · [Open](https://learningfolk.com/reading/sound-studio/)
+  - The first step in learning to read. Children learn the letter sounds a few at a time, then blend them into words. A parent can record the sounds in their own voice.
 - **Little Books (formerly Mini-Book Maker)** · [Open](https://learningfolk.com/little-books/)
   - Decodable readers a child can own. Each prints on one sheet of paper, cut once and folded into eight pages, with room to draw a picture for every page. You can change the words to make your own.
 - **Story Cave** · [Open](https://learningfolk.com/reading/story-cave/)
   - Text adventures for new readers, graded by reading stage, beginning with stories like The Sleepy Dragon. Children can also write and share adventures of their own.
+- **Word Castle** · [Open](https://learningfolk.com/reading/word-castle/)
+  - Spelling practice with the thousand most common words, sorted by reading stage. Every word is a stone in the castle wall. Words are read aloud, and a parent can record them.
 - **Story Desk** · [Open](https://thecorcoran.github.io/StoryDesk/) · [GitHub Repo](https://github.com/thecorcoran/StoryDesk)
   - An installable, offline-capable storytelling desk for children to draw pictures, write prose, and record audio narrations with multi-child local profiles.
 - **Fact Garden** · [Open](https://learningfolk.com/number/fact-garden/)
@@ -59,8 +65,8 @@ A personal collection of working projects, utilities, and ideas.
   - A Zork-style 1931 Prohibition text adventure set on Olympia’s Deschutes tide flats. Navigate a live low-to-high tide cycle, three competing factions, 25 locations, and three endings before the city raids at dawn on Day 3.
 - **Little Hollywood: Olympia to Juneau** · [Open](https://thecorcoran.github.io/OlympiaToJuneau/) · [GitHub Repo](https://github.com/thecorcoran/OlympiaToJuneau)
   - The float town is burning. Save what you can carry, get to the boat, and row ten legs of the Inside Passage to a cousin in Juneau, fishing, crabbing, clamming, and hunting along the way through log booms, whirlpools, fog, Pacific swell, and ice.
-- **Sail Away** · [Open](https://thecorcoran.github.io/sailaway/) · [GitHub Repo](https://github.com/thecorcoran/sailaway)
-  - A Zork-style 1850 sailing text adventure from Olympia to Sitka along the Inside Passage, with real tides, weather, coastal hazards, vessel upgrades, and an earned instrument strip. Currently sunset and playable as-is.
+- **South Sound 1850** · [Open](https://thecorcoran.github.io/sailaway/) · [GitHub Repo](https://github.com/thecorcoran/sailaway)
+  - A Zork-style sailing text adventure from Olympia to Sitka along the Inside Passage, with real tides, weather, coastal hazards, vessel upgrades, and an earned instrument strip. Currently sunset and playable as-is.
 - **Outlaw Cabin** · [Open](https://thecorcoran.github.io/outlawcabin/) · [GitHub Repo](https://github.com/thecorcoran/outlawcabin)
   - A turn-based strategy game on the tide flats of Sitka Sound. The Family, The Wild, The Feds and The Tourists all want the same islands, and the tide decides when you can walk between them. Win by best score in 30 turns or by holding every headquarters.
 - **Fort Ross: Thirty Years at Metini** · [Open](https://thecorcoran.github.io/FortRossGame/) · [GitHub Repo](https://github.com/thecorcoran/FortRossGame)
