@@ -5,12 +5,12 @@ A personal collection of working projects, utilities, and ideas.
 ## Projects & Working Ideas
 
 ### I. Curriculum & Learning
-- **The Curriculum of the River** · [Open](https://thecorcoran.github.io/MS-Math/) · [GitHub Repo](https://github.com/thecorcoran/MS-Math)
-  - A 3-year classical middle school mathematics curriculum built on 17" × 11" landscape broadsheets synthesizing geometric intuition, arithmetic precision, and Thomistic abstraction.
+- **The Curriculum of the River** · [Open](https://learningfolk.com/river/)
+  - A math course on paper for grades 3 to 12, done by hand, one real question at a time. Each grade has a parent book with every answer. You can print a sample free.
 - **Great Books Audio Directory** · [Open](https://thecorcoran.github.io/GreatBooks/) · [GitHub Repo](https://github.com/thecorcoran/GreatBooks)
   - A curated 4-year classical literature and audio directory aligned with the Angelicum Academy / Great Books Program sequence across 8 semesters.
 - **Learning Folk** · [Open](https://learningfolk.com/)
-  - Tools for families, on paper and screen: free games for students, reading, writing and math programs for home, and a planner for the family’s week. Many of the learning projects here now live there.
+  - Free, guilt-free games for children, tools for families to read, write and make things with, and the Curriculum of the River. Many of the learning projects here now live there.
 - **Sound Studio** · [Open](https://learningfolk.com/reading/sound-studio/)
   - The first step in learning to read. Children learn the letter sounds a few at a time, then blend them into words. A parent can record the sounds in their own voice.
 - **Little Books (formerly Mini-Book Maker)** · [Open](https://learningfolk.com/little-books/)
