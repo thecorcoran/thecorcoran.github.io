@@ -88,7 +88,7 @@ A personal collection of working projects, utilities, and ideas.
 
 ### IX. Jonathan’s Games
 - **Polar Bear Jackal Cheetah** · [Open](https://thecorcoran.github.io/Jonathan-Game-Polar-Bear/) · [GitHub Repo](https://github.com/thecorcoran/Jonathan-Game-Polar-Bear)
-  - One creature with a jackal head, a polar bear body, and cheetah legs. Run and jump through the snow, the desert, and the jungle, climb into foggy treetops full of dead ends, drop into caves, collect the pieces of a whole animal and turn into it, and find what he needs to build his home. Every three things unlock three new animals whose parts you can swap: eagle wings, a monkey tail for climbing, an elephant trunk. On a phone or computer.
+  - One creature with a jackal head, a polar bear body, and cheetah legs. Run and jump through the snow, the desert, and the jungle, climb into foggy treetops full of dead ends, drop into caves, put on a mask and scuba tank to dive, drill through the ice, dig tunnels for jewels, collect the pieces of a whole animal and turn into it, and find what he needs to build his home. Every three things unlock three new animals whose parts you can swap: eagle wings, a monkey tail for climbing, an elephant trunk. On a phone or computer.
 
 ### X. Ella’s Games
 - **Unicorn Hop** · [Open](https://thecorcoran.github.io/Ellas-game-Unicorn-Hop/) · [GitHub Repo](https://github.com/thecorcoran/Ellas-game-Unicorn-Hop)
