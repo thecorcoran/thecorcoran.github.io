@@ -86,5 +86,9 @@ A personal collection of working projects, utilities, and ideas.
 - **First Winter** · [Open](https://thecorcoran.github.io/Anna-homegame/) · [GitHub Repo](https://github.com/thecorcoran/Anna-homegame)
   - A young family moves into the grandparents’ house on three acres beside the railroad. Haul firewood, plant the garden, cook supper, visit the neighbors, carve Christmas toys, stop for the Angelus, and wave at the log train. Get everyone from Michaelmas to Candlemas, on a phone or computer.
 
+### IX. Jonathan’s Games
+- **Polar Bear Jackal Cheetah** · [Open](https://thecorcoran.github.io/Jonathan-Game-Polar-Bear/) · [GitHub Repo](https://github.com/thecorcoran/Jonathan-Game-Polar-Bear)
+  - One creature with a jackal head, a polar bear body, and cheetah legs. Travel to the snow, the desert, and the jungle, find what he needs to build his home, and roar at the bad guys. Every three things unlock three new animals whose parts you can swap: eagle wings, a shark tail, an elephant trunk. On a phone or computer.
+
 ---
 Jonathan M. Corcoran · Pacific Northwest · thecorcoran@gmail.com
