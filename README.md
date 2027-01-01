@@ -92,7 +92,7 @@ A personal collection of working projects, utilities, and ideas.
 
 ### X. Ella’s Games
 - **Unicorn Hop** · [Open](https://thecorcoran.github.io/Ellas-game-Unicorn-Hop/) · [GitHub Repo](https://github.com/thecorcoran/Ellas-game-Unicorn-Hop)
-  - Hold a button and keep a winged unicorn in the air through eight lands, from a candy hollow and a crystal lake to mountains lined with giant candy canes. Stop to eat the grass and have a baby unicorn. The babies fly along behind, grow up after three stops, and never fly away. On a phone or computer.
+  - Hold a button and keep a winged unicorn in the air through nine lands, past a candy hollow, over an ocean of leaping dolphins to a sunny island, and across mountains lined with giant candy canes. Stop to eat the grass, drink from the pool, and have a baby unicorn. The babies fly along behind, grow up after three stops, and never fly away. On a phone or computer.
 
 ---
 Jonathan M. Corcoran · Pacific Northwest · thecorcoran@gmail.com
